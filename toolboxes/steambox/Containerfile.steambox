@@ -19,7 +19,6 @@ RUN pacman -Syu \
         lib32-pipewire \
         lib32-pipewire-jack \
         lib32-libpulse \
-        lib32-openal \
         xdg-desktop-portal-kde \
         vim \
         nano \
@@ -36,10 +35,12 @@ RUN pacman -Syu \
         libbsd \
         noto-fonts-cjk \
         glibc-locales \
+        simde \
         --noconfirm && \
     pacman -S \
         steam \
         lutris \
+        protontricks \
         mangohud \
         lib32-mangohud \
         --noconfirm && \
@@ -49,6 +50,7 @@ RUN pacman -Syu \
     pacman -S --clean --clean && \
     rm -rf /var/cache/pacman/pkg/*
         # Steam/Lutris/Wine installed separately so they use the dependencies above and don't try to install their own.
+        # simde is only needed to build obs-vkcapture-git, whose PKGBUILD does not list it.
 
 # Create build user
 RUN useradd -m --shell=/bin/bash build && usermod -L build && \
@@ -59,7 +61,7 @@ RUN useradd -m --shell=/bin/bash build && usermod -L build && \
 USER build
 WORKDIR /home/build
 RUN paru -S \
-        aur/protontricks \
+        aur/lib32-openal \
         aur/vkbasalt \
         aur/lib32-vkbasalt \
         aur/obs-vkcapture-git \
