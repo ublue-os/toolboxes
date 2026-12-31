@@ -9,7 +9,7 @@ Environment=SHELL=%s
 Environment=HOME=%h
 Environment=container=podman
 Exec=--verbose --name %u --user %U --group %G --home %h --init "0" --nvidia "1" -- " "
-Image=ghcr.io/ublue-os/arch-toolbox:latest@sha256:411b89faf36ba311dbceaba21bb43fdc2ed329db9acada76e164a570fa2bf38f
+Image=ghcr.io/ublue-os/arch-toolbox:latest@sha256:fed7280fffeb4d4382c24d0555d85d9fc771617026696a3f7264d761e00df1aa
 HostName=arch-toolbox.%l
 Label=manager=distrobox
 Network=host
