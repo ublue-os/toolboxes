@@ -88,7 +88,7 @@ RUN sed -i 's@#en_US.UTF-8@en_US.UTF-8@g' /etc/locale.gen && \
         /tmp/*
 
 # https://github.com/coreos/chunkah
-FROM quay.io/coreos/chunkah:latest AS chunkah
+FROM quay.io/coreos/chunkah:latest@sha256:71e593421c5de7dcc7c8c5c50e98d3bac572055a76f399f61a491d123c20a523 AS chunkah
 
 # Rechunk
 ARG SOURCE_DATE_EPOCH

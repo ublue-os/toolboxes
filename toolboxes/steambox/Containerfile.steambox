@@ -87,7 +87,7 @@ RUN sed -i 's@ (Runtime)@@g' /usr/share/applications/steam.desktop && \
         /var/cache/pacman/pkg/*
 
 # https://github.com/coreos/chunkah
-FROM quay.io/coreos/chunkah:latest AS chunkah
+FROM quay.io/coreos/chunkah:latest@sha256:71e593421c5de7dcc7c8c5c50e98d3bac572055a76f399f61a491d123c20a523 AS chunkah
 
 # Rechunk
 ARG SOURCE_DATE_EPOCH
@@ -122,7 +122,7 @@ RUN sed -i 's/-march=x86-64 -mtune=generic/-march=native -mtune=native/g' /etc/m
         /tmp/*
 
 # https://github.com/coreos/chunkah
-FROM quay.io/coreos/chunkah:latest AS chunkah
+FROM quay.io/coreos/chunkah:latest@sha256:71e593421c5de7dcc7c8c5c50e98d3bac572055a76f399f61a491d123c20a523 AS chunkah
 
 # Rechunk
 ARG SOURCE_DATE_EPOCH
