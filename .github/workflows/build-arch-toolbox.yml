@@ -100,9 +100,12 @@ jobs:
             ${{ steps.generate-tags.outputs.alias_tags }}
           labels: ${{ steps.meta.outputs.labels }}
           oci: false
+          # Buildah < 1.44 discards writes to rw bind mounts of the build context, so
+          # mount it explicitly for chunkah to be able to write out.ociarchive
           extra-args: |
             --target=${{ matrix.base_name }} --security-opt=seccomp=unconfined
             --skip-unused-stages=false
+            --volume=${{ github.workspace }}:/run/src --security-opt=label=disable
           build-args: |
             SOURCE_DATE_EPOCH=${{ steps.epoch.outputs.epoch }}
 
