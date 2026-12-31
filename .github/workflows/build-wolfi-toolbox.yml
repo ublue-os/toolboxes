@@ -58,7 +58,7 @@ jobs:
       # Build image using Buildah action
       - name: Build Image
         id: build_image
-        uses: redhat-actions/buildah-build@9dc2ade9b5db229966b5025ae266311e12f349c4 # v2
+        uses: redhat-actions/buildah-build@fe349219661724c38ee6c7c550cf888f5516b32e # v3
         with:
           containerfiles: |
             ./toolboxes/wolfi-toolbox/Containerfile.wolfi
