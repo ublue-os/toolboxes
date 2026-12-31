@@ -1,4 +1,4 @@
-FROM docker.io/library/debian:trixie@sha256:4ae67669760b807c19f23902a3fd7c121a6a70cf2ae709035674b23e712e4d62 AS builder
+FROM docker.io/library/debian:trixie@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c AS builder
 COPY ./toolboxes/debian-toolbox/packages.debian /toolbox-packages
 
 ARG DEBIAN_FRONTEND=noninteractive
