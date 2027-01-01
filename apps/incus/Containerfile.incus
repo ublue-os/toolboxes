@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/ubuntu-toolbox@sha256:c3be6ee41633800237b1250bc6dbf783db8ac50b6270d685a17f6c38eb97e3b7
+FROM ghcr.io/ublue-os/ubuntu-toolbox@sha256:1fc7a83245484ad92ad83423a75873add0dd895542392033a3b7b87b175d2565
 
 RUN apt-get update && \
     apt-get install -y \

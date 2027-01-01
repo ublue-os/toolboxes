@@ -9,7 +9,7 @@ Environment=SHELL=%s
 Environment=HOME=%h
 Environment=container=podman
 Exec=--verbose --name %u --user %U --group %G --home %h --init "0" --nvidia "1" -- " "
-Image=ghcr.io/ublue-os/wolfi-toolbox:latest@sha256:13cdfa8b360e3724556772e3aba1318a37bd9b1231de29e68623839855945f5c
+Image=ghcr.io/ublue-os/wolfi-toolbox:latest@sha256:0885d3dce3059120f1c1ce7487226db32016610721dea6ba7ac08af9ab2e4a20
 HostName=wolfi-quadlet.%l
 Label=manager=distrobox
 Network=host

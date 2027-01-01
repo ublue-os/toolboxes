@@ -8,7 +8,7 @@ Environment=TOOLBOX_PATH=/usr/bin/toolbox
 Environment=XDG_RUNTIME_DIR=%t
 Exec=init-container --gid %G --home %h --shell %s --uid %U --user %u --home-link --media-link --mnt-link
 HostName=fedora-toolbox-quadlet
-Image=ghcr.io/ublue-os/fedora-toolbox:latest@sha256:4d2064ece878c49228699fa80de5ab0a1e616dbcba40495d94f8e4fdca9d2e0f
+Image=ghcr.io/ublue-os/fedora-toolbox:latest@sha256:670015f33081d03a1496ef35aebfc5b7ebc3017c04e0d38ed5bde6d81741cbbc
 Mount=type=devpts,destination=/dev/pts
 Network=host
 PodmanArgs=--dns none
