@@ -8,7 +8,7 @@ Environment=TOOLBOX_PATH=/usr/bin/toolbox
 Environment=XDG_RUNTIME_DIR=%t
 Exec=init-container --gid %G --home %h --shell %s --uid %U --user %u --home-link --media-link --mnt-link
 HostName=ubuntu-toolbox-quadlet
-Image=ghcr.io/ublue-os/ubuntu-toolbox:latest@sha256:c3be6ee41633800237b1250bc6dbf783db8ac50b6270d685a17f6c38eb97e3b7
+Image=ghcr.io/ublue-os/ubuntu-toolbox:latest@sha256:1fc7a83245484ad92ad83423a75873add0dd895542392033a3b7b87b175d2565
 Mount=type=devpts,destination=/dev/pts
 Network=host
 PodmanArgs=--dns none
