@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/wolfi-base:latest@sha256:66f19f10b6fc553f4e232ff1b495f75e683bf20136c41ae03fa75bd56a065bb6
+FROM cgr.dev/chainguard/wolfi-base:latest@sha256:2f447fe747b4c5baaed018bf013a85d0058e488d07f29b8d198dbfa3ec97439c
 # Thanks to Nuno do Carmo for the initial prototype
 
 LABEL com.github.containers.toolbox="true" \
