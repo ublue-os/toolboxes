@@ -1,4 +1,4 @@
-FROM ghcr.io/ublue-os/arch-toolbox@sha256:1e8666938593f344ce9ec58a7a0ed9ff19e5b6bb70756df752239d80959f6b2b AS builder
+FROM ghcr.io/ublue-os/arch-toolbox@sha256:9322174620124a4aa75b91c5d06cadce23a7f1cb9b7a452fb9a17079fe5f23cc AS builder
 
 COPY ./toolboxes/steambox/files /
 
